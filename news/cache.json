@@ -1,15 +1,169 @@
 {
   "items": [
     {
+      "key": "fe61b71389b674d2",
+      "title": "防範缺氧職災！職安署馬祖宣導局限空間作業安全",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tZEF0RHRaNWd2Tmxwamg2SUg2NGFHcTlXNllmNktPWjVPaW8zeENVWl9hWWRPd1RGeGp2WktfczFLcjg3SEs4eW9XR0t6NE1PMTdrUTU2UGNMMU9tV0E?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:01:59 GMT",
+      "pubTs": 1796140919.0,
+      "desc": "防範缺氧職災！職安署馬祖宣導局限空間作業安全&nbsp;&nbsp;馬祖日報",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
       "key": "cc4d60a183d5e68b",
       "title": "勞動部擴大免費職業病健康檢查保障，新增3類預防檢查及1類追蹤檢查",
       "link": "https://www.osha.gov.tw/48110/48417/48419/218040/",
-      "pubDate": "Mon, 30 Nov 2026 16:18:59 GMT",
-      "pubTs": 1796055539.0,
+      "pubDate": "Tue, 01 Dec 2026 15:36:39 GMT",
+      "pubTs": 1796139399.0,
       "desc": "為強化職業病預防及守護勞工健康，勞動部今（30）日修正發布《勞工職業災害保險預防職業病健康檢查及健康追蹤檢查辦法》，將「苯乙烯」、「甲苯」及「二甲苯」3項有機溶劑作業納入預防職業病健康檢查給付範圍，另將曾從事「苯乙烯」作業的勞工納入健康追蹤檢查保障。以落實預防勝於治療，擴大從事該等有害作業之勞工健康…",
       "source_id": "gnews_law",
       "source_name": "法規更新",
       "badge": "teal"
+    },
+    {
+      "key": "09fd384a912c878b",
+      "title": "職安署與連江縣政府共同辦理缺氧及局限空間危害預防說明會，強化業者及工作者危害辨識知能",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/218114/",
+      "pubDate": "Tue, 01 Dec 2026 15:34:36 GMT",
+      "pubTs": 1796139276.0,
+      "desc": "115年10月15日於連江縣發生船艙內局限空間作業重大職業災害，造成3人缺氧死亡。經職安署派員檢查初步了解，勞工進入船艙內部從事維修作業，因未落實「先通風、再測定、後作業」原則，導致缺氧暈倒於船艙內，現場2名勞工見狀相繼進入搶救，亦暈倒於艙內。職安署提醒，使勞工進入密閉船艙、鋼製鍋爐、儲槽、反應槽等…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "22604b2b6e9eb170",
+      "title": "新北新莊建案工安意外3死 建商經理等3人交保",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94S0FvZWM2TVU3VXhfYlVwbGZjTFBqd2prRHpyWExtS25JM0owZUVMVnh0aDBCNXR6dE11QWtOMWMxZ0hnZjJwVmR1cHFsLTNr?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 15:10:02 GMT",
+      "pubTs": 1796137802.0,
+      "desc": "新北新莊建案工安意外3死 建商經理等3人交保&nbsp;&nbsp;信吉衛視+",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "dadcfb15ad11c51a",
+      "title": "新莊工安意外釀3死 檢諭知建商、營造廠、包商3人交保",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UVlnOUdZRE1LX0w3b0d1WTAxYTlvSkJ5NUhXel90eXpYRmlkVzBIVHoxZVZGMFdoR1pEMjRoWUJrZVZMb0ZaUUdicG9UaUIzUGcwY3d4SXd2R1RrODcwUUV3NWlPVHl10gFuQVVfeXFMT0dJSEtZcVFIVF9mR24xV2RHdWI4RFdfWHNvM3dxUGNscDNHd2s5ZUl4aXdDTlAxZmtLbFBrQ1RhV2pEQnR4bkNheVZ2VnhhMnVCX0M0b2JjNGtGaVQ4elc5UFMyV09xUE1IM0xIdHc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 13:08:00 GMT",
+      "pubTs": 1796130480.0,
+      "desc": "新莊工安意外釀3死 檢諭知建商、營造廠、包商3人交保&nbsp;&nbsp;自由時報",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "c56d5fe689a06199",
+      "title": "新莊新建案重大工安意外 連續壁坍塌3死 營造商經理20萬交保",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUVNqdXZGR3lkN3Nwb2ZFYUZRWjdVckQzZ0c4VFROeTJlbl91WUVvakRNenF5WHd1NmVuWVU3MkFqN296MGlwU0NpZkFuQnNYTWJ4b1o2SnNXV2Nla0tz0gFfQVVfeXFMUGZRU2p1dkZHeWQ3c3BvZkVhRlFaN1VyRDNnRzhUVE55MmVuX3VZRW9qRE16cXlYd3U2ZW5ZVTcyQWo3b3owaXBTQ2lmQW5Cc1hNYnhvWjZKc1dXY2VrS3M?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 12:35:36 GMT",
+      "pubTs": 1796128536.0,
+      "desc": "新莊新建案重大工安意外 連續壁坍塌3死 營造商經理20萬交保&nbsp;&nbsp;經濟日報",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "e50764893b089547",
+      "title": "新莊工安意外釀3死 營造廠經理、包商分獲20萬及5萬交保",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOTTRvM1UzanJ4VlBPbFB2RGd3NVNGQzNvWlFyZGlUSno5MER0VEMwZ1dIYUMyX09SQUlJV1U1T3ZaWWdPZ1hWM3lXZk00akNHSllVTXZNNXlGcFd0VjI3SjdHTEdpck12ODFsdGhqdzI1LU0xRkh1cmFqcXFIcWF1SDRsXzNpWlhGMXNyeVpaZG9TWmNYSFFiY2tRc01TdWJFYXRwZExGRXV4cE5jdEVaXzU2YUxZSDVOTnVEMzUtLVd0b2xuOE1DSmdxZnVBU01vMzhkV0hybjVKZmRXNW1mRVNacHJkc3F5NmhUOG9LRVJ1RFBGMGVCaHA5amV1TXZfWkJCdElqRUZfYVE5Q3JVNHBrX0M4bVlYWjItVDIxM3h5dlhteEdwNlJudjMzRXRsZ09FdzEzZmdGVHFGV0tZbGZrX3drSU0xQWpVdXZ4TWpEUy00dV85WHhkdFJsWnVtZXJv?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:33:03 GMT",
+      "pubTs": 1796124783.0,
+      "desc": "新莊工安意外釀3死 營造廠經理、包商分獲20萬及5萬交保&nbsp;&nbsp;Yahoo新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "7ffa6d2e8a9ab2d9",
+      "title": "衛工處強化道路作業職安 從警戒、防撞、能見度三面向把關",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGUXBySTBQdkp1Y0VKOVh4V1Q3akhUbkdVZ2FFNkNGQXY3RkFhVmNLU3dJajlseThxTEZnS2hBWUtUQnJ4Zy1Jcy1WaGxtaGhzZFE?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:24:05 GMT",
+      "pubTs": 1796124245.0,
+      "desc": "衛工處強化道路作業職安 從警戒、防撞、能見度三面向把關&nbsp;&nbsp;蕃新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "4b3f89169460f0bf",
+      "title": "新莊建案工安意外！ 3工人遭磚牆壓垮送醫不治- 綜合",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Fck9hOEFfN1RJT3JBaEdRZFZoQVpIRFIzRlc5bVZmU1QtZnBDWUVlZlZSMWRPRXN0V1lVNC1VRUc5WWMta183VGx2THVxTVF1SU5ubXdTd2lqU21CTXZud3BGMnQ1TlhEdVcwelV6SXQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 10:15:00 GMT",
+      "pubTs": 1796120100.0,
+      "desc": "新莊建案工安意外！ 3工人遭磚牆壓垮送醫不治- 綜合&nbsp;&nbsp;華視新聞網",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "9302c695fcc134da",
+      "title": "職安署：苯乙烯等3溶劑作業納入免費職業病健檢、一年一次| 生活",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZFl1M1BfR1RhVXJkMll4M1NpbTNCZl9PcTR4VlR5VzdLcTRYMnhfZnZCQnBMUVlQM29CVlNPZXZUU1o4aGwzS1BnUUU4cldyT3JxVzdtZGNBRHc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:17:45 GMT",
+      "pubTs": 1796109465.0,
+      "desc": "職安署：苯乙烯等3溶劑作業納入免費職業病健檢、一年一次| 生活&nbsp;&nbsp;Newtalk新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "d9ebda7d9e740443",
+      "title": "已賣出40戶！新莊建案驚傳土牆崩塌釀3死 市府勒令停工重罰",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QZUxtNDdWbjdWazlEajJvellGLVBWM2hMbGVNMUtvLVhhNW1UalJfcEd1aG5RVFBheEI4V215aVdyLUprY3pwcWtjUlVIS19K?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:11:00 GMT",
+      "pubTs": 1796098260.0,
+      "desc": "已賣出40戶！新莊建案驚傳土牆崩塌釀3死 市府勒令停工重罰&nbsp;&nbsp;自由時報",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "1f0586b6a946f8d0",
+      "title": "新莊工安事故3死！牆倒塌活埋人驚悚畫面曝光包商父徒手挖土超絕望| 社會焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16QVRlTGRJbzVaZWNCd09RckFZUEdncmI2RFV5bmxSWDUydEllTU52bXNLNUtkbFM5eHBhSkxoZnd6eWl2RzNqU0E1LXJKbEFDN1VXZmJDaWd3bF9s?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 01:55:20 GMT",
+      "pubTs": 1796090120.0,
+      "desc": "新莊工安事故3死！牆倒塌活埋人驚悚畫面曝光包商父徒手挖土超絕望| 社會焦點&nbsp;&nbsp;太報 TaiSounds",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "aa1754715933ebb3",
+      "title": "新莊工安意外3死「磚牆重壓」倒塌畫面曝光！檢方今上午相驗",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlSTFxLW5xZzdFTkdUR2hDZk8wT1dVOW9QY0RDYVBBbmRTTmJyZkduemhUaTNvMlAwZEZYMVF2NVNFR00zOTZwcFpPa1p3QnJ6UkZzSmY0NA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 01:35:21 GMT",
+      "pubTs": 1796088921.0,
+      "desc": "新莊工安意外3死「磚牆重壓」倒塌畫面曝光！檢方今上午相驗&nbsp;&nbsp;台視新聞網",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "8d5c41ea9a177d12",
+      "title": "新莊建案重大工安意外釀3死 磚牆倒塌3工人遭活埋驚悚畫面曝光",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YYTFtQzVNZTJLdjRtMTFHUHpjRGREVXprUGt2dGpNMVRMOVdoV09HaXF5ZnZhMDFVUUR4amktV1daOG9FdDdLZjI3eUk4bXE3Mk8zUUZYdUhDU2lOQlhJLXRIMEhxR2ZwVnFhaEkta1rSAXBBVV95cUxNWGExbUM1TWUyS3Y0bTExR1B6Y0RkRFV6a1BrdnRqTTFUTDlXaFdPR2lxeWZ2YTAxVVFEeGppLVdXWjhvRXQ3S2YyN3lJOG1xNzJPM1FGWHVIQ1NpTkJYSS10SDBIcUdmcFZxYWhJLWta?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:52:00 GMT",
+      "pubTs": 1796086320.0,
+      "desc": "新莊建案重大工安意外釀3死 磚牆倒塌3工人遭活埋驚悚畫面曝光&nbsp;&nbsp;好房網News",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "6e57bb92dae91cd9",
+      "title": "新莊建案鄰房磚牆倒塌3工人亡 法院前例：開挖未設防護雇主依職安法判刑",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zRVAzUy1xUnlKRkk3QXZMdk1CajhRVnkzMDRDN3hFV3dBRVZrOW5ORWxNRU0tRS1TOTFqdkhiTk5nemVrTFFnLQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:31:00 GMT",
+      "pubTs": 1796085060.0,
+      "desc": "新莊建案鄰房磚牆倒塌3工人亡 法院前例：開挖未設防護雇主依職安法判刑&nbsp;&nbsp;PeoPo 公民新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
     },
     {
       "key": "510b727374dba3ea",
@@ -1035,171 +1189,6 @@
       "badge": "red"
     },
     {
-      "key": "57d330742a97d044",
-      "title": "【23:40 即時新聞】Micron Technology(MU) 重挫逾5%／AI晶片利空與工安事故雙重打擊",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkF1WmcwTVliSUFvRUQ0bmJHdTZFNGpxZ2JiQVNOWDlDaTYyZkRrVzNHWjZ3WUF1a3lGOUVwRW15MXU1MUtIYzQ1cU92dnZXM3FxeFNKbUktOHZnMkFEMzdBSUhfRjItVUR4ZVg3QmJnUlgtSE4wWDNFX0tfNDVCcU5BVlZBVVBOY2FsMVF3?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 15:40:38 GMT",
-      "pubTs": 1794930038.0,
-      "desc": "【23:40 即時新聞】Micron Technology(MU) 重挫逾5%／AI晶片利空與工安事故雙重打擊&nbsp;&nbsp;CMoney投資網誌",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "40110adf265e9271",
-      "title": "臺南工務局強化職場霸凌防治 推動「零霸凌、有溫度」友善職場",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dmVRY2FhN2xHNEgtWDd4eVhYYzR5Z2xUNzlBNVhtZzhZUmlQYnYyeFdYbTJDVm1Qcmp0TDBJTTUtTWRWc3c3VFNaV1UzLUEyaXc?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 09:31:27 GMT",
-      "pubTs": 1794907887.0,
-      "desc": "臺南工務局強化職場霸凌防治 推動「零霸凌、有溫度」友善職場&nbsp;&nbsp;蕃新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "3d2a128fcae66f34",
-      "title": "拒絕職場霸凌！ 南市工務局傳授「自我保護三步驟」",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNNjZBeE1UVy1MNmtZU2lwVGF6YnVNV0lpQTNZOVJZUU5yTlBYZTVhYk1lREpzVE9QXzNWWWRKZHdEeGFfb0piTlFObmZkWF9Vbk9PQW5MTzRQbjhlWWFobHhIaWJoU216TGNjalVzNUlGeUFOM0ZOZEZCb2tBdHRRdVh3OFV1b19DTktfWFZoZkd0cEVZY25LU0tybldWck1Ca0pBakpoSTJ4MWQzU2o1NVVGNXQzejRTNERpenJBd0owMnJuejltTVctYV9hekJXenlmYTRQRUo0UFRaYzVxbTllY1ZUemZnSTAyOXFGay02d2lhTW9ObTZVLWY2WklBSnNHTDl6MmpBLUppbmhHT0xpWEJrME1NN2ZoNFIxTUFoam9fcWVwTFRRM2hnV0VTYzlWTERidG4wUHllYllXWE90cjExN2FuTUpkOTdUNWEwVlN6T2s1UEV3bFh1cmU2djRzYTV3?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:02:38 GMT",
-      "pubTs": 1794902558.0,
-      "desc": "拒絕職場霸凌！ 南市工務局傳授「自我保護三步驟」&nbsp;&nbsp;台灣好新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "bbbb6585ec9c7f04",
-      "title": "拒絕職場霸凌！ 南市工務局傳授「自我保護三步驟」",
-      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNbWxEeHVJcllXV2l6a2U2UDRBaldMV2dRd2tjcmhURFg3M2ZHbkc4LXlNdGZEMFdHY25xLUN0RmNNYXJZU1J4UXVnalJUanU2ZXhBdXJoU3FUZmxWdl9EUi0tMHJ3dmNpaS16em5mc0pTVFpkaUZzVkU5V1haNVJ6cm9mZFBXVVN2LXlPTW9zbG5mbW50bFZMZTd6ZnNDVDFoay01eTFkN08zR2FsS1Q3NWhqWVNKdnhiZlczaC1Lc1VpQV81VmxESVJtRFpBUTBLZ1BGY19uMlVxQU5GdE1XTXk5MzZGSk1ndXNZMzZFTzd1dFcyb2lzZExPeGFqRkk1QVpEU3hmMG91aHlBb1c3ODYxWjNkU0h1aWNBUU5FZHpUV2hFMWgxQkdYRDdmbUo3NWNFUmtSbUF0dURzRFJPX3QyaXJTTkRaZVlLTkstR1p0QlRwV2FXX3VpbjRqMm9HQjF0eGhraDVMamJwODQyUFMzM09xanFrQmdVcm03ZnZEbWFKbUlTMXJhMA?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:02:38 GMT",
-      "pubTs": 1794902558.0,
-      "desc": "拒絕職場霸凌！ 南市工務局傳授「自我保護三步驟」&nbsp;&nbsp;台灣好新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "4b8bc5af76cc8f5e",
-      "title": "營造作業安全訓練(職安卡)新制上路 勞動部強化教材、數位管理及授課品質",
-      "link": "https://www.osha.gov.tw/48110/48417/48419/213772/",
-      "pubDate": "Mon, 16 Nov 2026 14:47:01 GMT",
-      "pubTs": 1794840421.0,
-      "desc": "為提升營造作業人員安全意識及訓練品質，勞動部依據《營造安全衛生設施標準》及《職業安全衛生教育訓練規則》，今(22)日發布《營造作業安全訓練實施要點》，從教材內容、訓練管理及講師資格三大面向精進訓練制度，讓安全教育更貼近工地實際需求，並透過數位化管理及品質查核，確保訓練確實落實。新制不增加工作者的訓練…",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "5877171b45b3f2e2",
-      "title": "勞動部修正發布承攬管理檢查注意事項 強化風險評估、施工協調及統合管理，落實源頭防災",
-      "link": "https://www.osha.gov.tw/48110/48417/48419/214908/",
-      "pubDate": "Mon, 16 Nov 2026 14:43:15 GMT",
-      "pubTs": 1794840195.0,
-      "desc": "為配合《職業安全衛生法》第26條、第27條修正及增訂第27條之1規定，勞動部今（30）日修正發布「加強職業安全衛生法第26條至第27條之1檢查注意事項」，建立全國勞動檢查機構一致性的檢查及認定標準，並提供事業單位落實承攬管理的實務參考，進一步強化施工過程的風險管理與源頭防災。 職安署表示，本注意事項…",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "db67e0daa8ee8ce7",
-      "title": "【22:30 即時新聞】Micron Technology(MU) 跌5.67%／AI晶片族群遭拋售＋台中廠工安意外壓抑買氣",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlNLTVNWZVpVM3VCdlhzeTdCQm1QY0plX2JQUEtiZ05XSGEta0pWeHdaU0oxdk03QTd4UllxbW11RjJoNHZVMGgxMXpaNHVKbURTd3RzNG5laEZJektxMV9OemZCNWNpNlc5OExvVzBOZ0h1dHFKajR1aU8tdjRWbmhFbGtWRHdRWmhiWnF3?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 14:35:13 GMT",
-      "pubTs": 1794839713.0,
-      "desc": "【22:30 即時新聞】Micron Technology(MU) 跌5.67%／AI晶片族群遭拋售＋台中廠工安意外壓抑買氣&nbsp;&nbsp;CMoney投資網誌",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "188d613f97c1b347",
-      "title": "【22:30 即時新聞】Micron Technology(MU) 跌5.67%／AI晶片族群遭拋售＋台中廠工安意外壓抑買氣",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmVzbDdENE5UOGRLS1JPb0t6VlVsRGxBNjY4MkhZSDJjTUstc1lJZ0NGSHNYUjQ2UXlQZUUzWG5jWmJJNjRmbE85TXBxcXRYQWctQXpWU2xmc01uVXduTFpVTVhOa3lTaDdQaHVBQmwyY1ZuY1RETm56SmN1bzQwVGdCYjd5YzlMWWc4cGd6U0Jja2tF?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 14:30:48 GMT",
-      "pubTs": 1794839448.0,
-      "desc": "【22:30 即時新聞】Micron Technology(MU) 跌5.67%／AI晶片族群遭拋售＋台中廠工安意外壓抑買氣&nbsp;&nbsp;美股放大鏡",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "8b07dd677587af23",
-      "title": "台中后里廠區怪手翻覆30歲司機重傷不治 美光：自主停工調查原因",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQWUVqU19IVjB5Q2lYakpTQXZ5dnA1dnRiVDJBYUtBNlpTeTJPSDdSN1VXMFZuQUc2eGlETC11ZnN2VVNXOG1IUWdmRzdSY2Rqa2Z4emp0M0pfUHVGSzV3WjNIUmpwTEYtZzdnYk5iOVFXQ2ZBUzZWbmlCMUQ1ME5WTUdTQ2lTMlpiZVJnbTRyWVRPVDgzeTA5cFNfM0hBVFNqcDJmYVpZeldhSVFrbkZiQnFROVpxVzF5VmFDS190ZmhrdTkxc3dBNTlvdm5lbUtZRjJrMlJkNjNNNUxhMjdaTmdCR2pvbzVBWXpLc2pIQngzUmZUamNvLUJJTHRIUzBSNVdjWGwwWXZ2Zi16RWlONUU5YmtGZDZvRW5SRGg3T2NnZlBxdkU2SE00QzQ4NlB0S09FbU0tLXVTczJzZnpNMW9TT1dqQWU5LTFseFUzQlF2SWlPZEY0MHRIOTZEQUpRVmdpUElCS2hWT0pSWDlOTmZQVzVjUU5vbS16QW1UdWRSNjZwenUxNU5mZ0lhc1AwYWo3NVdiVDA1cWtSOGFvUkxSdExMUGc?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 11:59:18 GMT",
-      "pubTs": 1794830358.0,
-      "desc": "台中后里廠區怪手翻覆30歲司機重傷不治 美光：自主停工調查原因&nbsp;&nbsp;Yahoo新聞",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "80d6068ea74a2071",
-      "title": "嘉義縣年度安全健康週烤肉聯誼暨優良職安表揚- 政府消息新聞",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXd0N1kzQ2hZV2p2QWlHVzNuX2lrRmVQWVRIS0h5VGpIS09TcUEzdnQ2RVdESHZBMWp6eWhhUVNoVktEY0MyTVJDVE9uSVZSd1NiOEJPNXJtc0ZfbVlKanpmTDMzdU05d3VoWmMwajhORERZY0FWcV9OSjJHNHYtVll1TmY?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 10:59:18 GMT",
-      "pubTs": 1794826758.0,
-      "desc": "嘉義縣年度安全健康週烤肉聯誼暨優良職安表揚- 政府消息新聞&nbsp;&nbsp;PChome Online 新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "5cf3632a112d1943",
-      "title": "嘉義縣年度安全健康週 烤肉聯誼暨優良職安表揚",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPVl9HVklydjZpOGx5Vk1aYjNRNDduLVhUeGxKOWhvbzQ1WFRzc3V4eGtlX1BHTFcxMjNFUmh1SWtBNC03UEh6UVZuWVpvOFVLTkpZS1JNZ0RwSGQ0Mkp0a1hpSVhkVWliNDh0LXdadEJncFFZVWdNNTh4SG1rSkxXSnFzUDNUS3lXZjJJdG1qRS1SaURMZW5vTDhzZGVuT19JRllSMGo2em93TGpoVi1la0FJSG56OFNnZ0FhNjAxWUwxTXo2ZkpDbU5KeFRuaGpHbWc3WEc4bmppc3FOMUMxS0hzQVhlQTBjenBGX2sxNS1xSnh0Tnc5SGFCTW8wUU5OYXZBNG1LbTBMQkVVWXp2T1JZdUMxdzB6TGRLakpTZWRCa1VCcVZNSVptam1fbi1pUm9lMzJXM3ZqR1pVSjFWaEdGLXdkcE9HOEsyX0JjSTA?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 10:59:18 GMT",
-      "pubTs": 1794826758.0,
-      "desc": "嘉義縣年度安全健康週 烤肉聯誼暨優良職安表揚&nbsp;&nbsp;Yahoo新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "b0e2997319167c9f",
-      "title": "職安法新制上路！北市勞檢處舉辦「源頭防災・安全永續」職安衛論壇，產官學共商源頭管理新機制",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tbS1mSE9iSVdUOXBFRnpKUk9KX1NYRGZmSF8yaHU5Qzh1UHNsM0xWOURycFNxM3V3R0oxbzRpY0dpZG5GdzNIeDBtTnQzaTAxSnc?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 10:47:20 GMT",
-      "pubTs": 1794826040.0,
-      "desc": "職安法新制上路！北市勞檢處舉辦「源頭防災・安全永續」職安衛論壇，產官學共商源頭管理新機制&nbsp;&nbsp;蕃新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "130736bc38633bf6",
-      "title": "中科園區台灣美光發生重大職災 管理局勒令停工並強化工程安全管理",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DZi1MeExzbThuSVFlM004YUp4ZUkwdXROZjJrUUw1QXpzX1gxc0U2YzYwWXk4UkdueElHY2JUdHNybEZpaERjTFJycS1WblFmT0liLU9hSU80d9IBX0FVX3lxTE5vUWJUc1hPM1JGN1JQeGhwMDNXdTlxLVZzNDZBQ1pIbm9vVHFtLXlUS3dsRXZ1XzJJbjFEQy13QWgwRE1rS1VTdGUySWZOWjFzbU9nbnU1eVBoR05rNUpV?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 10:40:00 GMT",
-      "pubTs": 1794825600.0,
-      "desc": "中科園區台灣美光發生重大職災 管理局勒令停工並強化工程安全管理&nbsp;&nbsp;經濟日報",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "9bf38eeb665de929",
-      "title": "中科廠挖土機翻覆30歲工人不治！ 美光表遺憾：已自主停工- 社會新聞",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbk9DM2V1YlU4eF9EeU0zN2RXOVFrcU5Va3BHcmNJN3hsdHI5YmF2UkNwT0pMNFBOWUpxRllVd3dkQUtTMk1vaDVWNWkydUhhUTRyLUdocnJNYXNNUV96YUgxdDZHNHVTQzFJRzZCQWpNNVFJbG1XdlJlVVRmSW1pb3lxQ2xxSHhaLVRn?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 10:05:48 GMT",
-      "pubTs": 1794823548.0,
-      "desc": "中科廠挖土機翻覆30歲工人不治！ 美光表遺憾：已自主停工- 社會新聞&nbsp;&nbsp;PChome Online 新聞",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "e823b0d6163b21bc",
-      "title": "快訊／又爆工安意外！30歲司機被怪手重壓 OHCA送醫仍不治",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxONk1xREdQVjdwSVBVNmVlOG4zRlBPUUNEN25ZOF8taVVFX1hOQTdIOFZaX1l5WTM0a0I2S2RiVGlvcE13d002RnFfcWZLWEpldm15YjZlVGpBVkZXZFdwYmowYmhjUmYzVVFINEZlX2taQ2xjd0twRE1fYVJJWGRrd1Q5enpULUZEOHVTUWZwMU1ESUlySy0yNGFscy1TbDJyNXpoVW9DaFlFU3VSa1hTdDJfakhXZ3FHd3pYbkFNN2lDdFdQTUM5U0pMYVRpSHJLZFc5eFNtczlVbkFDSFJzNzhKS2o2ZUUxTGxYeEJMNXAwcVo0RDJnbDExdnBKMmd5aFFzT1NHeEY0UmhINzRjX084SEdCSUpTRFNMNE1fRzFmUUR1NjZuZVlzcFR3T0drSldUOVZISDN4QkVTT2tiVjlhS0ZlMVg3MTc3TE50dGw5VjNIZzFjUnZWbw?oc=5",
-      "pubDate": "Mon, 16 Nov 2026 09:19:00 GMT",
-      "pubTs": 1794820740.0,
-      "desc": "快訊／又爆工安意外！30歲司機被怪手重壓 OHCA送醫仍不治&nbsp;&nbsp;Yahoo新聞",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
       "key": "e705a9b66d3432f2",
       "title": "職安署辦理首梯新進職場霸凌查察員申訴調查教育訓練，提升案件調查處理專業知能",
       "link": "https://www.osha.gov.tw/48110/48417/48423/215216/",
@@ -1706,5 +1695,5 @@
       "badge": "green"
     }
   ],
-  "lastUpdated": "2026-11-30T09:09:56.177270+00:00"
+  "lastUpdated": "2026-12-01T16:45:38.674681+00:00"
 }
