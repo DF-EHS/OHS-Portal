@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "key": "ddfaa8a15f501be6",
+      "title": "公告指定「三軍總醫院附設民眾診療服務處」為辦理勞工體格與健康檢查特定檢查項目之檢驗機構",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/218146/",
+      "pubDate": "Mon, 07 Dec 2026 09:36:16 GMT",
+      "pubTs": 1796636176.0,
+      "desc": "一、依據「辦理勞工體格與健康檢查醫療機構認可及管理辦法」第17條第4項及「勞工體格與健康檢查特定檢查項目檢驗機構指定及管理作業要點」第6點規定辦理。 二、指定「三軍總醫院附設民眾診療服務處」為辦理勞工體格與健康檢查特定檢查項目檢驗機構，檢查項目「血中鉛」、「尿中鉛」、「尿中鎳」、「尿中無機砷」、「尿…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "a704d58c0faf7cc1",
+      "title": "台中工安意外！女工人施作擋土牆 右腳遭挖土機壓傷急送醫",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTF80SGdMNFhjNVlMV1YzOXZPNmVIcldtb3lwcHRTenRFdkREckl3LWFFLXk0cEtkUjRnLXZMSnUwTnJGZ21ZOU5veEpuT2Zmam4yX2pKSjBIY2kzNk1ZQkJzaVN5dURH0gFuQVVfeXFMT0Nmclo3VkJhUWotT1VyU0hlV3hzc0NqNlo4YnRhOXlMdUhsamZzZFMyckQ1ck8tWmtiV1lYMFR3clFtTkUzVFUzbV9aMm9BOEVtWUF1VWo1Y2pONjdiTjVBUXM2MWVWUXJfQURveHc?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:56:54 GMT",
+      "pubTs": 1796633814.0,
+      "desc": "台中工安意外！女工人施作擋土牆 右腳遭挖土機壓傷急送醫&nbsp;&nbsp;自由時報",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "a14fa1e57504c2c8",
+      "title": "影/驚！台中工地傳工安事故 挖土機壓傷女工人右腳急送醫",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPN0JaS0F1c3Z6SHBsdkNHRHZuLWY2MnIxazhjQnh1YVBTZk0zNlRDbFVmZlB5WWs4SWRpcjFKOGRFUU85TFBJcDBIVENtRUdBZThRT2ZHbDRaLU5aODNiR09ZYWhfeWJKMmVRZjE1eEk2U1I5aHVnQ1dnaHZ5THpNcXdsQ2xxelduWkI1azd5VVpsT0sxWGNwaDVOMVV6UllncFBtMHlTY2VIZkotcjRYMEM1NWgwNl82UjAzR201UXR0R2ZCSzJ5WVNBTGxjUG83UDhvZUswaEtVcC16U1ZyQkNvcEdCb2VFVDRsN1dhdXktS1RVazMtdEdnTjNacllpOVNpcEZ4U3RRb0NlRzJWMWtZbW9NYVhKaXlxQzJBR1lRelJ3WW01UVVYdEdVb2R5VG9zRkxNVDhJRko2cVlBYzBVWjNneG1YZ0MzSVVlb2ZrSFpIUFZPNkxpZ3BOYzZxYjljVVRFT281Z2toRjdqQ1YwM3F6b0E?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 07:39:10 GMT",
+      "pubTs": 1796629150.0,
+      "desc": "影/驚！台中工地傳工安事故 挖土機壓傷女工人右腳急送醫&nbsp;&nbsp;Yahoo新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "61797fb027e3613a",
+      "title": "台中工安意外！67歲女工人遭挖土機壓傷 右腳撕裂開放性骨折",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwLXJsbl9sNmJFeGZ2OS1EYVRPVXFoUG9YaGM0Y01RbXdlT2dzNUpJZTY0U2tsbzdQaXZlc1VyajVwRUpMTFY0UjFxNzVOMjQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 05:23:00 GMT",
+      "pubTs": 1796620980.0,
+      "desc": "台中工安意外！67歲女工人遭挖土機壓傷 右腳撕裂開放性骨折&nbsp;&nbsp;TVBS新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "ab7ea6b02b5b0234",
+      "title": "台中工安意外！67歲婦上工遭挖土機壓斷腳 現場驚悚畫面曝",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vUXlwX1pLRFA4UUkySVRraTRYWUczM21OQjZDUEZEeFFNQWpLRzUwYi1PT0JEcThycVRkSjRDLVNORHJmcy1KMmx5d1ZmM2dqSDY4MlBxMWR6QXE1X0ZVY2RQbzdsZ3FKTnV3aGF3?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 05:02:27 GMT",
+      "pubTs": 1796619747.0,
+      "desc": "台中工安意外！67歲婦上工遭挖土機壓斷腳 現場驚悚畫面曝&nbsp;&nbsp;中時新聞網",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "b2ec43fe33572301",
+      "title": "台中工安意外！67歲女擋土牆施工...右腳遭挖土機壓傷急送醫",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90MkNSR0dXS21oUWQ3NVBQRXV1VGRGOW5tMnJkVDVwUmJDUVNDY1kyV3MxdmNrZVlXcHVCWjNET2tmTmFSTGVkZDh3d29aTUh0RTFIVWROelkwV04tdGfSAUtBVV95cUxPMEswT1haYzVyS3NUMl9DQXY2Zm1lX1RkdWt0bmtjOUo0YW5iMVNUOVFvTENFWlJZd2F3T251ZGE3UjFyMEIwYXVoOTQ?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 04:36:00 GMT",
+      "pubTs": 1796618160.0,
+      "desc": "台中工安意外！67歲女擋土牆施工...右腳遭挖土機壓傷急送醫&nbsp;&nbsp;ETtoday新聞雲",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
       "key": "690900c848e58467",
       "title": "新竹市垃圾焚化廠工安意外 員工墜貯坑失聯 疑似骨骸確認非人體",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04TXJmYlRiTTBWNnFFQ2VSZHFTWE1iX3EtOHh3S0w2Mkp2ODNnX3ZPTUFHY0tnTHkxcmtPckpkOEplNDlUUGlZeHJCeVdEYVR6T1E?oc=5",
@@ -78,6 +144,17 @@
       "badge": "red"
     },
     {
+      "key": "5729e9c0dd133d9b",
+      "title": "職業安全衛生－職場霸凌防治措施faq-事業單位篇",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xUE0yaGstclNXUzlMdDNpeGYwNTZMX2NlUUo5Y19vYVFnZV90TFctWllib2U4OTFRUXpFMkkzdlQ0eHNtWlZ3UHpMbm1rNlR0ekhzdURqWG9IdUltVUE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "pubTs": 1796371200.0,
+      "desc": "職業安全衛生－職場霸凌防治措施faq-事業單位篇&nbsp;&nbsp;基隆市政府",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
       "key": "e7cad550796bf6a7",
       "title": "為推行育兒友善職場新制，勞動部預告《性別平等工作法》及《就業保險法》相關子法修正草案。",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GaU1aaHBWWF95WnFDRnRwWlM3TEdtY2U5QTNNVGhDb3lsdkJWM0NxLXJCWXltaTVwbS0tZ0FBRG8tMm4wVF80TmFvb1VMTkp6WHctZmNkN3lZYWNEQ0E?oc=5",
@@ -87,6 +164,28 @@
       "source_id": "gnews_law",
       "source_name": "法規更新",
       "badge": "teal"
+    },
+    {
+      "key": "3e7e2931c7356e76",
+      "title": "為推行育兒友善職場新制，勞動部預告《性別平等工作法》及《就業保險法》相關子法修正草案。",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yT1pLdmJHTXZaZFRfRlE1b1h5a1ZRWk9CUElRbGkzNUlnTzdyaFdCVFY1Ql9BbWFSdWM4a042cm5WX25uSjZJaWtsX3psTUJuRUcwV2VHUnk?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 06:24:25 GMT",
+      "pubTs": 1796365465.0,
+      "desc": "為推行育兒友善職場新制，勞動部預告《性別平等工作法》及《就業保險法》相關子法修正草案。&nbsp;&nbsp;勞動部全球資訊網",
+      "source_id": "gnews_law",
+      "source_name": "法規更新",
+      "badge": "teal"
+    },
+    {
+      "key": "6ce977d1b5992067",
+      "title": "職安守護・愛不打烊！彰化縣攜手各界守護彰化勞工平安- 社會新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUVFfc0VIVmdfZlYySE9nRzVGaThjMzBqaGMwaVBTZzk1OEpsU2p0a01pTWxtUDF6aHd2c0wxX0JDdGFQMkVWTlFXaWI3cFBRYWxfdjdHNGI5ak1GWG94T2lrM3FrX1JwQ1lJX3hieC14TjV6VzNGek4xWW9Lam44LXJVWTRkZ1d5bVhYRw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 13:56:35 GMT",
+      "pubTs": 1796306195.0,
+      "desc": "職安守護・愛不打烊！彰化縣攜手各界守護彰化勞工平安- 社會新聞&nbsp;&nbsp;PChome Online 新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
     },
     {
       "key": "24698bd5d59cd7c5",
@@ -128,6 +227,17 @@
       "pubDate": "Thu, 03 Dec 2026 05:06:49 GMT",
       "pubTs": 1796274409.0,
       "desc": "彰化重大職災死亡人數年減68.8% 王惠美感謝職安夥伴守護勞工&nbsp;&nbsp;Yahoo新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "f6972b719ff9cc43",
+      "title": "彰化重大職災死亡人數年減68.8% 王惠美感謝職安夥伴守護勞工",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFTXUwWTFUcVh0NXdqa0xUTjZJUGVraVJKSnRjeU9GRFhPWjgzOFc5cVFGUEU5ZlFfX3RBUWhZcDJfajJLTFRTMUtUY0tjVW1aTDdBSQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 04:57:26 GMT",
+      "pubTs": 1796273846.0,
+      "desc": "彰化重大職災死亡人數年減68.8% 王惠美感謝職安夥伴守護勞工&nbsp;&nbsp;互傳媒",
       "source_id": "gnews_incident",
       "source_name": "重大職災新聞",
       "badge": "red"
@@ -1145,83 +1255,6 @@
       "badge": "red"
     },
     {
-      "key": "df9250e6eb977221",
-      "title": "遇到職場霸凌，可能因為不同狀況不敢在工作期間申訴，這樣該怎麼辦？ 勞動部職業安全衛生署指出，即使霸凌行為終了已超過3年，勞工離職後1年內仍可提出職場霸凌申訴。 你不可不知的重要權益》https://reurl.cc/gN9XLz",
-      "link": "https://news.google.com/rss/articles/CBMimwhBVV95cUxOdGw3T3dzRFVwRHFJTWpuMklCdGZaWi1yVExBN1g0bXN3REdtTHhpU0o5SHpzNjc4Sk84SzEweHdCRkV5TWlJNGV6enRPQmJzeFJmclJqdndfWDYtbU1jSWp4ZkhkZGZfVUNTNjY5X2xvSWFNQ1BYYm1SbFd1TDlfVFQ4WmRUY3VORUFyVUhyVnRMT0ZLZ0xRbHB1bVVQYmJGUlFnenhramd6cDdGVjJEU0hkUXZ2UFZQMEx1N3BZQ0xGTW9GM25ya0dwZm8xdnh3ZXZ1a2h6UVVqcWtscTZJeEd3eEdkTWxEYnZGNU5mUHlDLWFFZXZIaENabVNmUlBlSkJ3NHJmbnBhWWhjdGRCNlFlZDk5ZW9LVGN4bVVfZkd2Q3JiSXoyNXgtbWJyZFcxY2Nza0ZhTmZReEdQeWRmdHFVcW11cXA5bWpSeU5PQnBEeE9wWlVDN0NxUDgtQ25hWWhZeE9fWDN4R2U3eHNkVDFudXNucGJmMzM1YldDN05BUDNYVFB4Y2JyOWR4akdfWHljNnJTRmoxUGxrN3d0VFhBcDRNM1FtX1VybGhUcVNqMlNyOHI1YnY4OGl6SjVES3IyM2NiSElSOXc3SEp5U1dOSjMzUzRzdm00YzNudkFjUFZWNmw2aXFIVERqdVJDbWlUUHh3UC1fdWRWUUJUSGFFb1JJTXBkNG43cUp2d0FITHZQOVRjdGNVYUNtaTExSUpKczJtaHRhbDMzZ2dDdVpnS2pxWEtObVlGVmpfTERqY3VLWDFoNGxjWkpVeW55eVVLYUFtWDdCcWgyLWUzbjB3TjhtN2sxY1pBNlZ5UkNTY1dQRlg5OEZRYUpqN1JIT1hQanZ5NXBTVU5MV2U1SlpsdWZJUGt0aVMzbllQWXBrajdsanZpVDIwMUJRQkd4VklBSG1jVGZJLTkta0F6clZhUlNZSXA3VFB0T05xZ0VGamdpaURhNDlfVi1EWklIZXJZdW1UZC1SVmlRZHZZLUNmbTVhaWlfWXM2UmZMNkQxUHdRZnpnS2lZdHJLd3B5NGhUQjBIZWFuWkI4QVh5elhCaEFId2xKZUh0cTBUOV9BZkRBdzNyWHZCWTctTkI5R0J6Y0FMTXRnRHdJTk5QeGVic3dacEFjRnZSWURQOHdyb3g5Y2JEcnhKWVAxUVNSZW9fQmFFYzRtOGIwbkljc2VKWFVrZU5jM3dRaF9LQTRMMFFpcnBmQWJiTWl4cW1HdWQwcEIya3RscmltSXVPMnVwaWtRNFowU3VRWU92djJQSTZLczU2Zy1FWGY3aFltdm1ueDR4alZlOGZjM19yMXNwbjdPOHRNRVRhaDFra2RRUzNCYVMzYkUwdEdlUDk1Z0Z4d0stYy0wcE5WYW5nYWhJcVJkYnB0empF?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 08:40:35 GMT",
-      "pubTs": 1795423235.0,
-      "desc": "遇到職場霸凌，可能因為不同狀況不敢在工作期間申訴，這樣該怎麼辦？ 勞動部職業安全衛生署指出，即使霸凌行為終了已超過3年，勞工離職後1年內仍可提出職場霸凌申訴。 你不可不知的重要權益》https://reurl.cc/gN9XLz&nbsp;&nbsp;Facebook",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "fa8fa406dc0bfabf",
-      "title": "職場霸凌終了逾三年 職安署：離職後一年內仍可申訴",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKX0pvSnBpQTNEc1QzeU1hMTNMdlRHc1FjN3Uwa3JKUEhHLU5VcWs1Rnl2X2VleUFhcXhNWWE1WFRwTzl5SV9FaXN3aHdBd21oYkRKM1Vzb1c?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 08:12:00 GMT",
-      "pubTs": 1795421520.0,
-      "desc": "職場霸凌終了逾三年 職安署：離職後一年內仍可申訴&nbsp;&nbsp;民眾新聞網",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "36a5c29b88aa1477",
-      "title": "討論牆 | 復健科門診常見的職業傷害排名",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5taUptc3hJZXcxOHN5ektId1AxQlItZnVVa1BhZlhnRnd5TTRQaUFXcGhqTW5xTERZYmJObENLWVNrTEZlWFVoRExEZWpjVm5NNU9OSVgyYjB0c09DZ1lVOHZXblo?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 01:55:43 GMT",
-      "pubTs": 1795398943.0,
-      "desc": "討論牆 | 復健科門診常見的職業傷害排名&nbsp;&nbsp;LINE TODAY",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "72c6915c4cf7bbe9",
-      "title": "職安百分百、平安跟著來！黃偉哲與勞工朋友健走關子嶺 攜手打造健康安全職場",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LbzZjNWViZnNnbEhpdHJnb1BCR2dqTUV3bTlHTWpKckg1MVhFQlJCNGhqRE9tbFhuZVdYZmRyRnVuTi03UTNpVDBxS3R0V0x4aDZ6Z1Ixd2tqOS1maU1Xc1hn?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 01:30:29 GMT",
-      "pubTs": 1795397429.0,
-      "desc": "職安百分百、平安跟著來！黃偉哲與勞工朋友健走關子嶺 攜手打造健康安全職場&nbsp;&nbsp;新媒體經紀人",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "6ede8518cea0e2f7",
-      "title": "台南「職安百分百」健走吸逾2.2萬人 關子嶺結合山林、溫泉推廣勞工健康",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81eUZHUWZ4TG91RDJPekdoekg5bWZuVDRnTk5jQkFGMFVNY0V0S2Utb3BESnZBdXFEY0Y1YVRoV3ZGbE9JR2tlaDBxQ3pHYjYycUw5d2tIdw?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 14:11:29 GMT",
-      "pubTs": 1795356689.0,
-      "desc": "台南「職安百分百」健走吸逾2.2萬人 關子嶺結合山林、溫泉推廣勞工健康&nbsp;&nbsp;焦點時報",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "d7c571541f065fa2",
-      "title": "關子嶺職安健走 勞工親子參與",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vaE95OUFHNDJSeklLNjV0QV9Jd2R0NDRMY0JKTVM5RV9SREl3eHFTbWJJMXdYbmlXdTlHOFpNNXdMbVdJXzdKakFvWFk3dWVEeXc?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 13:22:21 GMT",
-      "pubTs": 1795353741.0,
-      "desc": "關子嶺職安健走 勞工親子參與&nbsp;&nbsp;中華新聞雲／中華日報",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "1350771ee22372ea",
-      "title": "中部５校職安衛研討會登場 中臺科大結合實境體驗強化實務力",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PR0laaEhDWk5yMTZwUmpMOGtEcUg4cVZuTy1uTjNnSURWcDJPM2FTUlVCQjJ0Mk9tZ3NkZXo1TFF2V1drOW5EZFZQUkl6N0FZdGxLSmlSaw?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 10:25:12 GMT",
-      "pubTs": 1795343112.0,
-      "desc": "中部５校職安衛研討會登場 中臺科大結合實境體驗強化實務力&nbsp;&nbsp;觀傳媒",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
       "key": "440498d24435e99d",
       "title": "公告監測對象、採樣數量及頻率之實施方式，自116年1月1日生效。",
       "link": "https://www.osha.gov.tw/48110/48417/48423/216768/",
@@ -1761,5 +1794,5 @@
       "badge": "green"
     }
   ],
-  "lastUpdated": "2026-12-06T08:19:58.897024+00:00"
+  "lastUpdated": "2026-12-07T09:08:08.589540+00:00"
 }
