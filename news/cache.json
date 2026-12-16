@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "key": "18d7e6001db0d1c0",
+      "title": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZlRtR1FMWi1jVkMwUUF4RzkwSmRVVUhpYWVHbmpnQlRET1JEdEtydFJQMkx4aUktODlpQVM2LU9jQ1I0b19qanY1MjVpbFBxRUp6aWduRndwSUVteUhuWjdn?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:34:51 GMT",
+      "pubTs": 1797402891.0,
+      "desc": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」&nbsp;&nbsp;阿蓮區峰山社區發展協會",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "1f59cb3ca659f4a2",
+      "title": "常喝含酒精提神飲料 職業傷害發生率是一般人的1.8倍！專家呼籲上工前應酒測",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tbURvMWJmeW1wTnN2dFpTRVFLajVPanZUbkR2RDM5dWZlZXo4YTk2N2NaMUwyMVZaU2cyTEtEbGdtdnJmS19TcUtUUnBfWm03N0s4MFdEblVrVDl3SGw0RlA2TkbSAWRBVV95cUxNLW1EbzFiZnltcE5zdnRaU0VRS2o1T2p2VG5EdkQzOXVmZWV6OGE5NjdjWjFMMjFWWlNnMkxLRGxnbXZyZktfU3FLVFJwX1ptNzdLODBXRG5Va1Q5d0hsNEZQNk5G?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:28:23 GMT",
+      "pubTs": 1797402503.0,
+      "desc": "常喝含酒精提神飲料 職業傷害發生率是一般人的1.8倍！專家呼籲上工前應酒測&nbsp;&nbsp;倡議家",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "a2b8722a704f3811",
+      "title": "有片｜廣州32歲程序員「居家辦公」猝死案 妻提交逾7000條通話錄音獲認定工亡",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdU9OQ3U4S0VUVkFuZXdQTlVvdTRTa0JWQ1FuN0ljbmJrZ3FLWVJrcWlhUGN5NzdsUDh6NjNwZmNKS1kwaGMzLXhhMF9kdTljSkpLVXRxS3haemVlellJTW5UbXRXR094NFhBb2x6Yw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:23:29 GMT",
+      "pubTs": 1797402209.0,
+      "desc": "有片｜廣州32歲程序員「居家辦公」猝死案 妻提交逾7000條通話錄音獲認定工亡&nbsp;&nbsp;Now 新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
       "key": "2fc77dc107455156",
       "title": "宜蘭縣府獲雙項職安衛與勞動條件績效獎勵",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByU1B0dWdYUWN0UlNLeHpIT1pyS29aeGNLVzZlVlBfUnpPUTBSTVlsb0pMWHB6SG8xNDBHNjE0blZWNlpXbTBTVUphMTdNN09Ecnc?oc=5",
@@ -65,6 +98,17 @@
       "source_id": "osha_announce",
       "source_name": "職安署公告",
       "badge": "green"
+    },
+    {
+      "key": "21844bf40a80ff66",
+      "title": "-推動建構消防人員工作安全衛生作業中程計畫 本縣消防局獲特優",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tSFBoOTRfaDc1dEhXdkJtRE1PeEJUdlEwZ05IQVhwSHhKMkhmUFotS184ZmZ4bHdwYW1BcU5xWi04a1c5NVVpNVVSVlhod1NTR1Q2QXU2WjNpQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 16:03:49 GMT",
+      "pubTs": 1797264229.0,
+      "desc": "-推動建構消防人員工作安全衛生作業中程計畫 本縣消防局獲特優&nbsp;&nbsp;金門日報",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
     },
     {
       "key": "4dd6db0c3c87b8c7",
@@ -172,6 +216,17 @@
       "pubDate": "Mon, 14 Dec 2026 03:46:00 GMT",
       "pubTs": 1797219960.0,
       "desc": "工傷定義｜湖北男子上班取奶茶外賣摔至骨裂 人社局：非生理剛需不屬工傷&nbsp;&nbsp;Now 新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "716b80001d7d5ce9",
+      "title": "每年逾2.4萬人請領職災給付 工傷勞工10年內自傷風險高4.5倍",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CVzVaUDEwV2hxMFh0eHItMFpCQVlzRHd0YnQ3R185dVpoeXZsSXB5TUYxLXp4MmlJbXh6THl3aG9hLU1rbGFTdVNMSEZGZURSNWxJak13a21wS2U5QlAwdTZn?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:45:00 GMT",
+      "pubTs": 1797219900.0,
+      "desc": "每年逾2.4萬人請領職災給付 工傷勞工10年內自傷風險高4.5倍&nbsp;&nbsp;上報Up Media",
       "source_id": "gnews_incident",
       "source_name": "重大職災新聞",
       "badge": "red"
@@ -1090,105 +1145,6 @@
       "badge": "purple"
     },
     {
-      "key": "976fea4780ec2014",
-      "title": "彰濱海龍降壓站工安事故釀3死 4名工程負責人各判6月獲緩刑",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBa2ZCWHRrY3VzNE1rTmpzRHNJbkw4bDNtcnJ4WGJ4VGYxSnMtZWhfcGlFZmtKZmxqMnNsYWxMaFBwbEh6NFphTUFVUm1Wc1lB0gFWQVVfeXFMTldzYkNqLUxDcWprWS1MdEhyNkRVdEIya1pfMFRfdGJ0bmt3UHJvbkRpRmVfb1NFR3Y3RHk1NTN5S2g4UlF3dHBaTDdvejQ3UERmWnd1UFE?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:42:29 GMT",
-      "pubTs": 1796200949.0,
-      "desc": "彰濱海龍降壓站工安事故釀3死 4名工程負責人各判6月獲緩刑&nbsp;&nbsp;UDN",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "d27392f5f3333379",
-      "title": "影/永和工安意外挖破瓦斯管爆炸烈焰噴2樓高7人受傷- 社會新聞",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFRjaGs5WEY5SVRUcWtZc3g1N1d5SDdvUm5NMEQ0NVhQUm9zTW00bGxpeS1EMEU4QVN4ZEpZTUQ0dzZQUzlfUkhtR1ZibUpGM1p3VmJCd2RyRWVPTzZScjJHRkdYdjlkV3RXVVY1YXE4TkV2b296eVZzZmdhaDA5VXI1bERRd0pkT2VJ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:05:45 GMT",
-      "pubTs": 1796198745.0,
-      "desc": "影/永和工安意外挖破瓦斯管爆炸烈焰噴2樓高7人受傷- 社會新聞&nbsp;&nbsp;PChome Online 新聞",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "684492219d7a322d",
-      "title": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KOVIwZUIxVUFDUnFrR0hiYTB0XzJ5djkycTJZeHUtQnZWT0gwaGM0WnpEamZLY3VUWnBLcV9sX2EyRldNbWVfdTRjQk1YVlBzSTlNMUJ4azJua1dhZFpn0gFkQVVfeXFMT2s3amtHUE1aZnVFc1NBRWpNV0RGb2QyMW9HaVJLQnMxVVk1V3dONEFMSEVTQXBGLWQ1dHNOcFBWMWlHSm56T3dWN3E3YmV2eTdIQXhVTUJ6djlQb0phQjlyaEliYw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "pubTs": 1796198400.0,
-      "desc": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布&nbsp;&nbsp;自由財經",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "009883be44e22cdd",
-      "title": "勞動部中旬將推企業導入AI指引協助雇主不踩法規紅線| 政治",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YZVB2dHBDY1dNOVk5a2t0VzBnellhVy1xUmM2R0xGaHRCNG9JUnJkTGwzVGxQVWNHLVdLVVluMjFpVlk4Ym9HWVo0bldJMlNCcU9NQWowRzBqNXc?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "pubTs": 1796198400.0,
-      "desc": "勞動部中旬將推企業導入AI指引協助雇主不踩法規紅線| 政治&nbsp;&nbsp;Newtalk新聞",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "7d0b55d438e55005",
-      "title": "勞動部中旬將推企業導入AI指引 協助雇主不踩法規紅線",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNT1VvWmpKdHFGSzM0WnBYdFdHbXB3ZFRDSlExR01WX2JXREJMZVFHNkJUWDF6MEdfajhrZkdGeEFQS0NzVW8zc1NpSHpHeS14WUpoSWdHNVJJcDEzd0VMZDdEdkdxdEVxOUhvZzBKOEV4a09GSHNMUk1Eek11eGFaaWlSa25QOGwtYlpGc0ZpWWtIX3B4S255aGRsaFdFd2ZIaUpiaEVWUFl3c0Y0QnBiZkVwczBXc2ZoWVllRmVsNmNOVTljRmJBM0s5OGQ0VXRRSzY2VzJWOVBFUTMtV3dNMkY1dHRhdmZxaE03ZG1Xc1UtVnhNNUJaQ1k2T0RGR0NzNkt2T3RiRlNoX2ZiWThYR0xUQUhtSXRkb2N6ckx2eFh3VkNRdldZSm1FdlF4UEFpT2lBLUNSUUhCRzRhUnhjbG1Hd0JIZnBRa2pCTjFkN0ZQUUk1R1FaU1N4c1c5aVdZY2VSMmFFekxnc1k?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 07:07:30 GMT",
-      "pubTs": 1796195250.0,
-      "desc": "勞動部中旬將推企業導入AI指引 協助雇主不踩法規紅線&nbsp;&nbsp;Yahoo新聞",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "b98832846294920f",
-      "title": "影/永和工安意外挖破瓦斯管爆炸 烈焰噴2樓高7人受傷",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CVXlnUURnbF82d2tLUms5Z0FYWWdvR19ZUXhRZ1RJQjlzNlZIQ1d5UkFVWUphZF9WcFBLaWFuWkFfWlFjSEhhOFpHV0F2MUtOdGRn?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 07:06:49 GMT",
-      "pubTs": 1796195209.0,
-      "desc": "影/永和工安意外挖破瓦斯管爆炸 烈焰噴2樓高7人受傷&nbsp;&nbsp;中天新聞網",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "6a657381b98a7b2f",
-      "title": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rN2prR1BNWmZ1RXNTQUVqTVdERm9kMjFvR2lSS0JzMVVZNVd3TjRBTEhFU0FwRi1kNXRzTnBQVjFpR0puek93VjdxN2Jldnk3SEF4VU1CenY5UG9KYUI5cmhJYmPSAWRBVV95cUxPazdqa0dQTVpmdUVzU0FFak1XREZvZDIxb0dpUktCczFVWTVXd040QUxIRVNBcEYtZDV0c05wUFYxaUdKbnpPd1Y3cTdiZXZ5N0hBeFVNQnp2OVBvSmFCOXJoSWJj?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 05:05:29 GMT",
-      "pubTs": 1796187929.0,
-      "desc": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布&nbsp;&nbsp;自由財經",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "ca2f0d842c3fcdcd",
-      "title": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KSWp6Q2JRM0thdHgwaTJEeloxQWN6MUtMTHBhTmcwSWpGbVFDc05TbzAzZWEydkdsdXpuMGNEMnFrME9fZGI4V1BMZXdqeGJ3U1VXSGYtbm0?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 05:05:29 GMT",
-      "pubTs": 1796187929.0,
-      "desc": "企業用AI篩履歷引歧視疑慮 勞動部AI指引12月中公布&nbsp;&nbsp;自由時報",
-      "source_id": "gnews_law",
-      "source_name": "法規更新",
-      "badge": "teal"
-    },
-    {
-      "key": "431cec719a315d5d",
-      "title": "新莊新建案重大工安意外連續壁坍塌3死 營造商經理20萬交保",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ubFZGdkdDOXFDQVhKbnZvOFdXRkoyUWZud2hYa0dkTXViMmUwRmxVZ0s2WExjdldVVUZpalVsdVBGN2djU1YzVlRsdFZMZk9ZbnEzbWd5WWozd3U4cEU4OUN4ZHdLNGZvR2hGM3p3WmrSAXBBVV95cUxObmxWRnZHQzlxQ0FYSm52bzhXV0ZKMlFmbndoWGtHZE11YjJlMEZsVWdLNlhMY3ZXVVVGaWpVbHVQRjdnY1NWM1ZUbHRWTGZPWW5xM21neVlqM3d1OHBFODlDeGR3SzRmb0doRjN6d1pq?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 01:34:00 GMT",
-      "pubTs": 1796175240.0,
-      "desc": "新莊新建案重大工安意外連續壁坍塌3死 營造商經理20萬交保&nbsp;&nbsp;好房網News",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
       "key": "09fd384a912c878b",
       "title": "職安署與連江縣政府共同辦理缺氧及局限空間危害預防說明會，強化業者及工作者危害辨識知能",
       "link": "https://www.osha.gov.tw/48110/48417/48423/218114/",
@@ -1750,5 +1706,5 @@
       "badge": "green"
     }
   ],
-  "lastUpdated": "2026-12-15T19:53:13.318529+00:00"
+  "lastUpdated": "2026-12-16T11:57:36.005907+00:00"
 }
