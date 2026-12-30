@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "key": "27aeeaef200370fc",
+      "title": "危險作業評估及通報新制會先宣導輔導，暫不開罰 小微型屋頂作業工程輔導期延長為至少1年",
+      "link": "https://www.osha.gov.tw/48110/48417/48419/221796/",
+      "pubDate": "Wed, 30 Dec 2026 15:08:29 GMT",
+      "pubTs": 1798643309.0,
+      "desc": "針對勞動部新發布的危險作業風險評估及通報新制，近來，有不少業內工作者特別對於小微型屋頂作業工程實施新制，提出意見與提醒，勞動部都持續聆聽掌握中。 職安署說明，「小微型屋頂作業工程」是指工程金額「未達50萬元」之屋頂作業，考量小微型屋頂作業工程之現場作業型態差異較大，也尚需更多時間輔導溝通，經通盤檢討…",
+      "source_id": "gnews_law",
+      "source_name": "法規更新",
+      "badge": "teal"
+    },
+    {
+      "key": "67a02ab2fb64f284",
+      "title": "職業安全衛生署函頒「變更管理指引」",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/221789/",
+      "pubDate": "Wed, 30 Dec 2026 10:00:27 GMT",
+      "pubTs": 1798624827.0,
+      "desc": "「職業安全衛生管理辦法」部分修正條文已於115年7月1日施行，依職業安全衛生法23條第1項及「職業安全衛生管理辦法」修正條文第12條之1規定等規定，雇主使勞工從事工作前，應事前進行風險評估，並依其事業規模、性質及風險評估結果，訂定包含採購管理等事項之職業安全衛生管理計畫，要求各級主管依其職責指揮、監…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "453fd1df45935abd",
+      "title": "勞動部公布115年職業安全衛生教育訓練單位評鑑結果。",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/219177/",
+      "pubDate": "Wed, 30 Dec 2026 08:59:38 GMT",
+      "pubTs": 1798621178.0,
+      "desc": "一、為提升職業安全衛生教育訓練單位辦訓品質，勞動部依職業安全衛生教育訓練規則第20條之3規定，針對設有職業訓練機構之訓練單位實施評鑑。 二、本(115)年度訓練單位評鑑結果，管理職類部分，優等7家、甲等8家、乙等7家；技術職類部分，優等7家、甲等11家、乙等4家。 三、108年至115年職業安全衛生…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "eb9911bca0247171",
+      "title": "微型屋頂工程未通報延長1年免罰 工傷協會：勞工墜落誰負責",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PTlZGMmJLZEtNWFg5a29zbnZpT1ExNzhvbXp2UEtxUUhkcWg4OXE2TkZncXlxdk9oSHZ0S1BveGV2QmJKRkJoN0ZWTWpFZk5NMDRfa3Vfdl9BYnQ2em1XVFEzRlB6TlRjLWZKUV9n?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:07:54 GMT",
+      "pubTs": 1798614474.0,
+      "desc": "微型屋頂工程未通報延長1年免罰 工傷協會：勞工墜落誰負責&nbsp;&nbsp;中時新聞網",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "f34af426027dbc06",
+      "title": "飛鵝山致命工傷│遭活埋斃命死者兒子認屍探員接走助查- 香港",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nVG5WVkFjOGtoU0o4eHVJYUQtZ0xsc29UN2RZNW9JRTI2ZHNGRE9XcS1Tc1N4SVJ4Tnl6bE5NT0NTTndocEV5U3gyS0Y0ekpac0FYNnpSbWp0M3FRSmtXMXNZVmx1Wk5iWFhsXzRHZlpKU2FsUk9Z?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 06:26:59 GMT",
+      "pubTs": 1798612019.0,
+      "desc": "飛鵝山致命工傷│遭活埋斃命死者兒子認屍探員接走助查- 香港&nbsp;&nbsp;香港文匯報",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "69f2ee867a3c3fa9",
+      "title": "打造「敢生、樂養、安心工作」幸福圈 高醫榮獲115年「績優職場群體健康守護獎」",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OaW1EWVdJelRNRVZPMDN3VmRJOGpvYU1JZHBOZnBFMXlQTm5tWTBzR05XNXVLQ3dNVUZVUXgzTVl0a1d1MWowT0QzWVI2R2tndEI0?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 06:11:23 GMT",
+      "pubTs": 1798611083.0,
+      "desc": "打造「敢生、樂養、安心工作」幸福圈 高醫榮獲115年「績優職場群體健康守護獎」&nbsp;&nbsp;台灣好報",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "80412f1f66d8d9ff",
+      "title": "國家職安獎中小企業標竿獎3席 台南企業拿下2席",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ob1NESVFmdWVpcFplZmlxM2Z0dWNGeWNrUTNtWU1ZT3F3eV9UTk1QYUxveE9EbFpzRkJKeTdLeW9zOVQxZ1Z0cmpJcWJKRTYwalE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 06:04:06 GMT",
+      "pubTs": 1798610646.0,
+      "desc": "國家職安獎中小企業標竿獎3席 台南企業拿下2席&nbsp;&nbsp;蕃新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "acc2ae865b446dc6",
+      "title": "飛鵝山奪命工傷｜死者家屬認屍 50 歲福建工人被山泥活埋",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPOFRvb2RZQTlCQWF3dzk5dThabU1ZbllKeUN6c2Y4MVV6YVVQOWpxaGoyZ3B1b0wtaWdhS2E4Y1pXMXVyV2g5cjRXS3dGU2x0OG5kblhkU2R5WmRRR3YybHFVaEV5LUZkYTdOb0pTdG52akYtYWtTbFQwZElYQXdGTVdfNjdYdUxOUndyeE5uYlRudE1sVnk3eDgtWmxkRWtiR05xNXM3NTA0dEFGdVdRTXNUMUY0bk1zWnpGTkhONjlmU0lwUlNfSGhESzBrX1c4bll6bmVqclpfa3k5VDFBNHNqb2h5NFcybzZEejRpdERxS29WVmh6YndZSElBMEZsekdBMkhYcm01akxHbVhRSURsTWlheDM5WUp1RUZHRjJCVEFSTmRKWk50eHZMekxESXZWRGpaU3hVYmNHVy1VZWJQWQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:24:33 GMT",
+      "pubTs": 1798604673.0,
+      "desc": "飛鵝山奪命工傷｜死者家屬認屍 50 歲福建工人被山泥活埋&nbsp;&nbsp;集誌社",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "7c40eb79885459d5",
+      "title": "飛鵝山工傷｜家族擁農地 董事股東屬兄弟叔侄 2人事發前1日離港",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPb1F6WnhacUw3MTR4eU5lWUdmM3h3aHBiSjB3VTNtWDZLbkF6dG1Zc0lMc1FMMklzZjJBYVY0OWdubnBQMGl1SmE5YThnZV83WlVBS2ZqUlo3aF9xOWlWaVpBZWs3bU13STh6bnFENHpkc2RwSFNhVHlvS3lET29sZG1ZSC0xb1ZtcUpvNHkwZzYxTHpYV0xvaG5kdkZWWEZ5RVJ6akVtRTliNGdqeVdSN044VzlXNUdNeTcwQi10cUZQdTJzNmZydmhTRUQ2clFRa3VvUThsamNBcWg2aVQ0SUpPWEw4ZzBJSzRvZWtLaERtRFNzTkI1cWxqUDl1UERfbXd3NE9SZWV0cFVYQUZxd3Buakt3ek1tZS1EeC1iTkJuZ0VrcWlEdG1yXy1HR3JTdkxKeGN1bEtZajVLQXp4YTk5S3JWbWRXLXlWbWpoQ0tCa2wzcGl2RzI5VU1qaDA5LTdBb09JaVEta2VvSk96MWtma05KaW5icWlTT0RkSjhKT3pDT1NVcEFCN1hqSnVyejBrQzJEbDkyVnM?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:04:20 GMT",
+      "pubTs": 1798599860.0,
+      "desc": "飛鵝山工傷｜家族擁農地 董事股東屬兄弟叔侄 2人事發前1日離港&nbsp;&nbsp;香港01",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "baf8e36a56b43852",
+      "title": "飛鵝山致命工傷｜議員吳傑莊任股東公司與芙蓉泌村集團同一地址 高諾國際：不知情、將搬遷 - i-CABLE",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOVGo0RU42LUQwMDdCMHVuNHJQUnllZmsySlFDd21TOUNzWDF2RU9qakRMaXdabU9iOTgydWxTLWIycUN4ZzViRWVSNHBYUHhncFVOQmhvRERfZFJDWEU0UVF5d1ozc1F5R3VvcUxuREpwcVEtbTVFUENtX0pUQURPTXRoRDRqZVBlRkhsUzNLbjFaSGtobFRnTjBXUDNCWFItNUx5ZHZldWY4bXRmYzZTXzB0RWpYcy0xWHdwVWl0Qkd2QldsTXhSb0FoeXBmMXRMcXpSWl9zaUJEdmdHV0VtQ3Vjb251Ni1vbnBzTHdHYWVXT2ZINjZMZGwyb1RXbGVCSkwwdGtDQ01EcmFTQnpSQ3hzX2ZtRFk0RVg4YmhJSWs2LWZzWlN6VkZzOUd2NlZQaEltM1BzV0hFckNKTkR6NUh3d0hBNGRyWmFkLV9oRHlQeFNzdzZxMm16enhLRnBISmlDSGR0ejB6X0hpMWIwSlk2YUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 01:20:15 GMT",
+      "pubTs": 1798593615.0,
+      "desc": "飛鵝山致命工傷｜議員吳傑莊任股東公司與芙蓉泌村集團同一地址 高諾國際：不知情、將搬遷&nbsp;&nbsp;i-CABLE",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "e9b6c26e73ef0207",
+      "title": "現場隨筆#04：你以為只是「順手把料放平台」？結構的耐心，其實比我們想像中更薄弱",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6UXVoVk9Eb1hTYVZYYWt1OUJHdW8xclhYSmNpZm9KZjh2eExPSUVGNlZmZXN6WTY0XzZFekwxNUt4Zk4tOGl5RU14OVNTajNOMmthV3lJSHBYdVlpSnfSAWNBVV95cUxPTEtLQzd2dkJqMGpQM2w0c0l2Tmc1S2piRE5jRG1GNENOVGVmWmhueU5ZQXJ1VjRMZEUwdGxrQi1pWW1tNWZhX1VvZjV2eFhiWjlfb1JpQVFXODZKYURoUENDZHc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 23:30:43 GMT",
+      "pubTs": 1798587043.0,
+      "desc": "現場隨筆#04：你以為只是「順手把料放平台」？結構的耐心，其實比我們想像中更薄弱&nbsp;&nbsp;vocus.cc",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
+      "key": "c38d76d2492342c3",
+      "title": "公告115年度經認可之職業傷病診治醫療機構名冊",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/221773/",
+      "pubDate": "Tue, 29 Dec 2026 16:01:51 GMT",
+      "pubTs": 1798560111.0,
+      "desc": "依「勞工職業災害保險及保護法」第73條規定以，為提供職業災害勞工職業傷病診治整合性服務及辦理職業傷病通報，中央主管機關得補助經其認可之醫療機構辦理開設職業傷病門診，設置服務窗口等事項。 本年度計認可2家醫療機構為職業傷病診治醫療機構，認可期間自116年1月1日起至117年12月31日止。公告內容請參…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "1b3db90851dd0f68",
+      "title": "欣興楊梅一廠工安事故遭罰 部分停工逾2個月後全面復工",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hTGJsNXVsc2M4UDM4VFVGWnB0QXhZTHU4SGw2bGRGQzFJd1V2eUpjSVJZSWFjRkUtTEtRc3I3LUljSE5mRkRrMDM5YS1hUDFiX3F1OVNGeldRZ1dyS1ktZmxrd0ZRRTljZGg0?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:12:00 GMT",
+      "pubTs": 1798539120.0,
+      "desc": "欣興楊梅一廠工安事故遭罰 部分停工逾2個月後全面復工&nbsp;&nbsp;DIGITIMES",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
       "key": "6aeabc4f78dce84d",
       "title": "台南市長表揚新舜營造及台灣汽電共生獲職安衛生獎",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xOXRJNmIzcFMxdEFCbWNZRDg2NUpUN3hrWjRIMGZWbGNzZzlZLWlKQzdXUXpBc2JEdGNVZDNMcEVUQnFjU3hhVHZxaXVqdFJmeVE?oc=5",
@@ -182,7 +325,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpQ2gxSWdYVXlUeWlnbGxiQ3kzR2UxUHc5REg3bkYyMTMzUW9sU2JuRm9qc0t1cVJMRHAyX3dIbk1kcHVhbmtQR3FaTGpzdnQt0gFWQVVfeXFMTm93dm1RRXRMcTQ1UjZBZVFmVGxwX1JpaWI5dkxFM2ZLVnI5UjRlWjhRd0RXV2JNdm5FRXdzOGxfWF9rSFRpOUJFbGJhMzMzYUNXS2NBbFE?oc=5",
       "pubDate": "Sun, 27 Dec 2026 08:33:07 GMT",
       "pubTs": 1798360387.0,
-      "desc": "新莊工安意外！33歲工人外牆作業墜落 失去呼吸心跳送醫搶救&nbsp;&nbsp;UDN",
+      "desc": "新莊工安意外！33歲工人外牆作業墜落 失去呼吸心跳送醫搶救&nbsp;&nbsp;udn",
       "source_id": "gnews_incident",
       "source_name": "重大職災新聞",
       "badge": "red"
@@ -925,94 +1068,6 @@
       "badge": "purple"
     },
     {
-      "key": "18d7e6001db0d1c0",
-      "title": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yZlRtR1FMWi1jVkMwUUF4RzkwSmRVVUhpYWVHbmpnQlRET1JEdEtydFJQMkx4aUktODlpQVM2LU9jQ1I0b19qanY1MjVpbFBxRUp6aWduRndwSUVteUhuWjdn?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 06:34:51 GMT",
-      "pubTs": 1797402891.0,
-      "desc": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」&nbsp;&nbsp;阿蓮區峰山社區發展協會",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "1f59cb3ca659f4a2",
-      "title": "常喝含酒精提神飲料 職業傷害發生率是一般人的1.8倍！專家呼籲上工前應酒測",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tbURvMWJmeW1wTnN2dFpTRVFLajVPanZUbkR2RDM5dWZlZXo4YTk2N2NaMUwyMVZaU2cyTEtEbGdtdnJmS19TcUtUUnBfWm03N0s4MFdEblVrVDl3SGw0RlA2TkbSAWRBVV95cUxNLW1EbzFiZnltcE5zdnRaU0VRS2o1T2p2VG5EdkQzOXVmZWV6OGE5NjdjWjFMMjFWWlNnMkxLRGxnbXZyZktfU3FLVFJwX1ptNzdLODBXRG5Va1Q5d0hsNEZQNk5G?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 06:28:23 GMT",
-      "pubTs": 1797402503.0,
-      "desc": "常喝含酒精提神飲料 職業傷害發生率是一般人的1.8倍！專家呼籲上工前應酒測&nbsp;&nbsp;倡議家",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "a2b8722a704f3811",
-      "title": "有片｜廣州32歲程序員「居家辦公」猝死案 妻提交逾7000條通話錄音獲認定工亡",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YdU9OQ3U4S0VUVkFuZXdQTlVvdTRTa0JWQ1FuN0ljbmJrZ3FLWVJrcWlhUGN5NzdsUDh6NjNwZmNKS1kwaGMzLXhhMF9kdTljSkpLVXRxS3haemVlellJTW5UbXRXR094NFhBb2x6Yw?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 06:23:29 GMT",
-      "pubTs": 1797402209.0,
-      "desc": "有片｜廣州32歲程序員「居家辦公」猝死案 妻提交逾7000條通話錄音獲認定工亡&nbsp;&nbsp;Now 新聞",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "de05737bf5edda31",
-      "title": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3amRONEdqWGV3ZjVFMUhpa0dFWlNULUxoX0ZFTnIzdzc4d3VpQ2poU09Ody1BN1ZMclUxTV9WYnVEQnRSRGVuSFRWaGtuYzZYbHBUZVdOY3BtNHF1TDFlTS1sWFlUY0pfMG1F?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 19:02:30 GMT",
-      "pubTs": 1797361350.0,
-      "desc": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定&nbsp;&nbsp;宜蘭縣政府全球資訊網",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "2fc77dc107455156",
-      "title": "宜蘭縣府獲雙項職安衛與勞動條件績效獎勵",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByU1B0dWdYUWN0UlNLeHpIT1pyS29aeGNLVzZlVlBfUnpPUTBSTVlsb0pMWHB6SG8xNDBHNjE0blZWNlpXbTBTVUphMTdNN09Ecnc?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:04:30 GMT",
-      "pubTs": 1797336270.0,
-      "desc": "宜蘭縣府獲雙項職安衛與勞動條件績效獎勵&nbsp;&nbsp;蕃新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "8bbd4defe3e3f727",
-      "title": "宜縣府勇奪職安、性騷防治與三金安獎 林茂盛肯定團隊",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SejhFNVB2QWhSSWNwcEJGZ194cUx2V0I5cGIzeThuOVpCZjZsNVBkcURQUEJqOWRlZG1xMklHek8zOWFDcW1tQjFJNGhBYXNPS3c?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 10:35:02 GMT",
-      "pubTs": 1797330902.0,
-      "desc": "宜縣府勇奪職安、性騷防治與三金安獎 林茂盛肯定團隊&nbsp;&nbsp;中華新聞雲／中華日報",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "5279ef98c203159c",
-      "title": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vTlpkQm1Za09fMW5wbVNXS05yWFNWT2hTbkhEZ29xU0QydnJIMHVfTUZBVlI0aUd2YllTbGxnSld5Y0FtaE5yZHpya0E2eXZjLTlNY1pKM19FWlIyTHJFWGRBbDBzY3pWSXZRUnNadDhOUUduaWZMdUdn?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 09:24:04 GMT",
-      "pubTs": 1797326644.0,
-      "desc": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定&nbsp;&nbsp;宜蘭縣政府全球資訊網",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "ab318d246504b001",
-      "title": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53SzZFcG5YWXBUNDBoM1ZwSzVwZ3pyX2NtN29xQzA5LVdRbHY4QzlnbmhLcGNkR25Xb1lsd1RJbkNiT3lzNGFMY1hQZ1lUWUhReEVwOUFMNUpRRThRWGVOcGItRnh4Nm4wZlhEZHlKWUtYdDhHYnRhdQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 09:24:02 GMT",
-      "pubTs": 1797326642.0,
-      "desc": "本府榮獲「115年政府機關推動職業安全衛生績效評核」良等及「115年度勞動條件監督檢查績效優良地方政府」乙組第2名肯定&nbsp;&nbsp;宜蘭縣政府全球資訊網",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
       "key": "eb9cae4fca606f05",
       "title": "強化危險化學品安全管理，職安署邀企業高階主管座談，並啟動專案檢查，防範火災爆炸事故",
       "link": "https://www.osha.gov.tw/48110/48417/48423/219370/",
@@ -1041,17 +1096,6 @@
       "pubDate": "Wed, 09 Dec 2026 07:40:37 GMT",
       "pubTs": 1796802037.0,
       "desc": "115年11月5日國內發生移動式起重機附掛搭乘設備(俗稱吊籃)作業重大職業災害，造成2名勞工自高處墜落死亡。經相關事件分析，起重機的正確操作、附掛搭乘設備之結構安全，以及作業過程中人員防墜措施的落實執行，皆為防止此類災害發生的重要關鍵。職安署提醒，事業單位使用移動式起重機附掛搭乘設備從事作業時，應確…",
-      "source_id": "osha_announce",
-      "source_name": "職安署公告",
-      "badge": "green"
-    },
-    {
-      "key": "453fd1df45935abd",
-      "title": "勞動部公布115年職業安全衛生教育訓練單位評鑑結果。",
-      "link": "https://www.osha.gov.tw/48110/48417/48423/219177/",
-      "pubDate": "Mon, 07 Dec 2026 17:27:25 GMT",
-      "pubTs": 1796664445.0,
-      "desc": "一、為提升職業安全衛生教育訓練單位辦訓品質，勞動部依職業安全衛生教育訓練規則第20條之3規定，針對設有職業訓練機構之訓練單位實施評鑑。 二、本(115)年度訓練單位評鑑結果，管理職類部分，優等7家、甲等8家、乙等7家；技術職類部分，優等7家、甲等11家、乙等4家。 三、108年至115年職業安全衛生…",
       "source_id": "osha_announce",
       "source_name": "職安署公告",
       "badge": "green"
@@ -1629,5 +1673,5 @@
       "badge": "green"
     }
   ],
-  "lastUpdated": "2026-12-29T07:46:36.619313+00:00"
+  "lastUpdated": "2026-12-30T07:26:24.875187+00:00"
 }
