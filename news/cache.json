@@ -1,11 +1,99 @@
 {
   "items": [
     {
+      "key": "222c000ff90c7ab2",
+      "title": "公告勞工健康服務專業機構提出認可申請之內容及方式，及經認可後申請變更之方式",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/221859/",
+      "pubDate": "Thu, 31 Dec 2026 15:15:23 GMT",
+      "pubTs": 1798730123.0,
+      "desc": "一、公告勞工特殊體格及健康檢查醫療機構、勞工健康顧問服務類之職業安全衛生顧問服務機構及全民健康保險特約之醫院或診所，依勞工健康服務專業機構管理規則第6條第1項、第9條第1項提出認可申請之內容及方式，及經認可後申請變更之方式，並自中華民國116年1月1日生效。 二、前開申請事項請至勞工健康服務專業機構…",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "6508678948b29b60",
+      "title": "強化高風險廠場火災爆炸預防 勞動部發布風險評估指引 協助業者落實源頭管理",
+      "link": "https://www.osha.gov.tw/48110/48417/48419/221851/",
+      "pubDate": "Thu, 31 Dec 2026 14:22:45 GMT",
+      "pubTs": 1798726965.0,
+      "desc": "為強化高風險廠場火災爆炸預防，勞動部修正職業安全衛生設施規則第185條之1至第185條之4，將自明（116）年1月1日起施行。為協助業者落實新制，勞動部今（31）日發布「職業安全衛生設施規則第一百八十五條之一至第一百八十五條之四之火災爆炸預防風險評估指引」，引導業者辨識製程及作業危害，檢視現有安全防…",
+      "source_id": "gnews_law",
+      "source_name": "法規更新",
+      "badge": "teal"
+    },
+    {
+      "key": "3921c5378ddce503",
+      "title": "勞動部擴大危險性工作場所管理 異丙醇及丁酮納入列管強化火災爆炸預防",
+      "link": "https://www.osha.gov.tw/48110/48417/48419/221846/",
+      "pubDate": "Thu, 31 Dec 2026 11:17:09 GMT",
+      "pubTs": 1798715829.0,
+      "desc": "為預防事業單位製造、處置或使用危險物造成重大火災爆炸災害，勞動部今（31）日修正發布「勞動檢查法施行細則」第24條、第41條及第29條附表一，新增異丙醇及丁酮為列管危險物，列管數量各為200公噸。事業單位運作該等危險物達規定數量之工作場所，將納入甲類危險性工作場所管理，依法應事先實施製程安全評估，經…",
+      "source_id": "gnews_law",
+      "source_name": "法規更新",
+      "badge": "teal"
+    },
+    {
+      "key": "1b4f4554da6b0f08",
+      "title": "公告115年第4梯次申請認可辦理勞工體格及健康檢查之醫療機構名單",
+      "link": "https://www.osha.gov.tw/48110/48417/48423/221825/",
+      "pubDate": "Thu, 31 Dec 2026 08:23:26 GMT",
+      "pubTs": 1798705406.0,
+      "desc": "辦理勞工體格與健康檢查之認可醫療機構名單、認可類別及認可期間表（115年第4梯次），詳如附件檔。",
+      "source_id": "osha_announce",
+      "source_name": "職安署公告",
+      "badge": "green"
+    },
+    {
+      "key": "6bf85825d31491a2",
+      "title": "趕工草莓蛋糕？ 韓名店工安事故連環爆 傳員工斷指、燙傷、上18小時班",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02VldqeHFHOWRUaUN1ODRTelhLQVkwaC16Qk5zR09YbWRHNTdPaldpNEFWOUx0NVJhMnJZSFpOWHpKak5yRFpCYk9BWVFaTWs?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 07:18:00 GMT",
+      "pubTs": 1798701480.0,
+      "desc": "趕工草莓蛋糕？ 韓名店工安事故連環爆 傳員工斷指、燙傷、上18小時班&nbsp;&nbsp;TVBS新聞",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "91368e47314359e9",
+      "title": "飛鵝山致命工傷│被捕49歲董事被控兩罪下午提堂- 香港",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KNnFDQl9FYUhmREpwWmdzeDhwM3hyYjFQVkx1Y1VrNkVENEQ3Qk1pSDQwMlpWZXFxZVVYcEd0UVA0MVVkYm5PNlNVMS1FNHdMSncwOURvWWdhR3BFb1k1bEQxeDRUUzdGQWswbi1lQnNZcTR6Y2Jn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 06:40:56 GMT",
+      "pubTs": 1798699256.0,
+      "desc": "飛鵝山致命工傷│被捕49歲董事被控兩罪下午提堂- 香港&nbsp;&nbsp;香港文匯報",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "df9a9d93239f85c1",
+      "title": "飛鵝山工傷｜一文看清調查報道 與詐騙園區、黑錢、議員有何關係",
+      "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxQbXFlZ0dtNU93Y1BiT0NVWl9mbXMtWmVjdm5jeDBKNVh2SzFEMTl1Q1hVdUZWSGxuZzQ1dk14NVdKY20xTEJkSEotLXVxNmZ6b1hLUFBKRVo0aVRvMTlJd19tN1J2aWw1TXJVVWprMTRZalVNTWJvNEJCb1NZdmFtSm44ZnVQejdZM3RmSG1OZzh4dmJKZGFPT0Vwc0t3dGxlUGdNVXBBRWNCVkdEMXNmRkdGU2JSNVlScWprODQzb0RmZ2xXTDlHNEUyQ0I1QTBhZkhtbXFOeHRGZUJ2UF9RVFpPLThhNlBrMWhNMnV0dkgyTGFwX2VVU1JmbVlfWlVZUUx4dVFkSFNlUmhlSFFQbk9pUWsyZ2QzS1BiUWlxM215Z1FGUWl1SW5MUVMzMjBnQlJ0cTJvMW9oUWN3SDh2cHVucjlvbXJhWDVWajY5Zk02bmlYa2YwMjN6c29GRTMwQzlqckpaNkZqWFl0NXk5QnFNQWUwelo5U0VDOG9DQmdnMXJhVmVtYlpLVWlzWHNOZnltOW1FTkRrQUV6QkE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:28:57 GMT",
+      "pubTs": 1798694937.0,
+      "desc": "飛鵝山工傷｜一文看清調查報道 與詐騙園區、黑錢、議員有何關係&nbsp;&nbsp;香港01",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "35a7820dac678206",
+      "title": "勞動部新增「異丙醇、丁酮」為列管危險物 緩衝期1年",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PbnhCbk1TMnkzVFpBLVEyZEpiVHpWN0FrTWhDSmgwS3UxXzAyTzAyWnFDZEE1TzF1R2hVN25fb2NpNFJJMlZkeVREbW1Td2VYUk5ZLWRCSk1RaTg?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 05:10:56 GMT",
+      "pubTs": 1798693856.0,
+      "desc": "勞動部新增「異丙醇、丁酮」為列管危險物 緩衝期1年&nbsp;&nbsp;Newtalk新聞",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
+    },
+    {
       "key": "27aeeaef200370fc",
       "title": "危險作業評估及通報新制會先宣導輔導，暫不開罰 小微型屋頂作業工程輔導期延長為至少1年",
       "link": "https://www.osha.gov.tw/48110/48417/48419/221796/",
-      "pubDate": "Wed, 30 Dec 2026 15:08:29 GMT",
-      "pubTs": 1798643309.0,
+      "pubDate": "Wed, 30 Dec 2026 17:05:19 GMT",
+      "pubTs": 1798650319.0,
       "desc": "針對勞動部新發布的危險作業風險評估及通報新制，近來，有不少業內工作者特別對於小微型屋頂作業工程實施新制，提出意見與提醒，勞動部都持續聆聽掌握中。 職安署說明，「小微型屋頂作業工程」是指工程金額「未達50萬元」之屋頂作業，考量小微型屋頂作業工程之現場作業型態差異較大，也尚需更多時間輔導溝通，經通盤檢討…",
       "source_id": "gnews_law",
       "source_name": "法規更新",
@@ -21,6 +109,17 @@
       "source_id": "osha_announce",
       "source_name": "職安署公告",
       "badge": "green"
+    },
+    {
+      "key": "f468a0178ebf6bb7",
+      "title": "職安卡新制明年7月全面上路 縣府116年上半年巡迴10鄉鎮市辦14場訓練 | 王秀禾 | 地方新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzMTJra3JmcVN4WkdOREVaM2NSRnJMUGJJSzFBR3JpelJYTlR5ODJ6cHNNWlp4UTl0elRFRXIwejU3bTExby1kRWFWVTk1QQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 09:48:00 GMT",
+      "pubTs": 1798624080.0,
+      "desc": "職安卡新制明年7月全面上路 縣府116年上半年巡迴10鄉鎮市辦14場訓練 | 王秀禾 | 地方新聞&nbsp;&nbsp;風傳媒",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
     },
     {
       "key": "453fd1df45935abd",
@@ -131,6 +230,17 @@
       "source_id": "osha_announce",
       "source_name": "職安署公告",
       "badge": "green"
+    },
+    {
+      "key": "ab5d59b1a3a34617",
+      "title": "市長表揚2企業獲國家職安獎",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyRVdWSTBGTFNCYzZEUkp0SkFNbWh2by1Pbm5VTHU0TjRfVllpdnV5UWw5WU5rSlRwZXh6WHlFZU1WN3JDOXhRZ3NOT2V3ZFlLVmc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 12:06:22 GMT",
+      "pubTs": 1798545982.0,
+      "desc": "市長表揚2企業獲國家職安獎&nbsp;&nbsp;中華新聞雲／中華日報",
+      "source_id": "gnews_ohs",
+      "source_name": "職安衛動態",
+      "badge": "purple"
     },
     {
       "key": "1b3db90851dd0f68",
@@ -325,7 +435,18 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpQ2gxSWdYVXlUeWlnbGxiQ3kzR2UxUHc5REg3bkYyMTMzUW9sU2JuRm9qc0t1cVJMRHAyX3dIbk1kcHVhbmtQR3FaTGpzdnQt0gFWQVVfeXFMTm93dm1RRXRMcTQ1UjZBZVFmVGxwX1JpaWI5dkxFM2ZLVnI5UjRlWjhRd0RXV2JNdm5FRXdzOGxfWF9rSFRpOUJFbGJhMzMzYUNXS2NBbFE?oc=5",
       "pubDate": "Sun, 27 Dec 2026 08:33:07 GMT",
       "pubTs": 1798360387.0,
-      "desc": "新莊工安意外！33歲工人外牆作業墜落 失去呼吸心跳送醫搶救&nbsp;&nbsp;udn",
+      "desc": "新莊工安意外！33歲工人外牆作業墜落 失去呼吸心跳送醫搶救&nbsp;&nbsp;UDN",
+      "source_id": "gnews_incident",
+      "source_name": "重大職災新聞",
+      "badge": "red"
+    },
+    {
+      "key": "775cea8ace17fb49",
+      "title": "新莊工安意外 1工人高處墜落命危",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nRi1NLS1Ea0JLNUJ2SHQ5TVJIQVF4WFNHSk1SbkRkS2NPMXNwTW9DYjIxTjRVUjUxYXJUdzZ3QXp3a01NUGtIMnVGT2ZybzFQbUNsalNGbXBzZnpNSlRTWHBwS1F5M3pR0gFuQVVfeXFMT3lTSXlZQjdjMXdKMVo1WHNxNjZ2d2RzY081ZW9UZTlsaEpTdy1hSF80QUNfZ1BwR1VjWnZxWTdGcWJwS193ci16MHRLYndfSnkyZ0hPdzNwbDRtQ19yZDRkUnFKZ1BxMW1UVEVfLUE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 07:53:32 GMT",
+      "pubTs": 1798358012.0,
+      "desc": "新莊工安意外 1工人高處墜落命危&nbsp;&nbsp;自由時報",
       "source_id": "gnews_incident",
       "source_name": "重大職災新聞",
       "badge": "red"
@@ -1002,72 +1123,6 @@
       "badge": "purple"
     },
     {
-      "key": "088a1b9621f71990",
-      "title": "華州工傷保險費率連續六年上調",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUWFTLUNZQnlWc0J2STN3MWswSFRTTTJuRktqWGFuS2lBdXctWDhBa2lfU3NqTXR6aTRONVlsdHRKNlVCMkcySHVqQ2V3SUdHblBFOEI5R0VZNU1sZmZaUHJR0gFnQVVfeXFMUExXSnB0TWlXb1U2Mk9ZcWZpaWpHSUxGVUlPNFMwRjJkQ3pqanRkN0Z1dldSWVp0LTBid2pzcTJyZmxGM2lpVk1hYmxmM0tNT2tHNlZYLWFzeExVLTRKai1SMlp5TTdpYw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 06:35:00 GMT",
-      "pubTs": 1797489300.0,
-      "desc": "華州工傷保險費率連續六年上調&nbsp;&nbsp;大紀元",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "a91fd6b5b81cd63a",
-      "title": "高雄推動職業安全衛生 市府攜手企業打造安心職場",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJN0d6ZGFlaERNVnlwb1pHODVWamJVdWRET1d3a0FlUFU3U2VMTF9XYmw4eHo4VEd4Z0hFY25OSjJiYlB2Q1c4N1FmRy1JQmdrV1VQckN6bkFwT0lzNnQzb1YycWnSAWpBVV95cUxNZ2Ewc1hUbGJqR1ExQ1lsUjdtdnVxcFNJMTR1bnJJZDMtUkgybjIzM09QVjF1cU1uQU5OSVBrV24xSV9uVk1HMW8tR21YQXVrakw4cVZfeFNkRm9Fa2FmR1V1MGRQN25ZcFZ3?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 03:48:26 GMT",
-      "pubTs": 1797479306.0,
-      "desc": "高雄推動職業安全衛生 市府攜手企業打造安心職場&nbsp;&nbsp;自由時報",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "86c3a60b9eaea741",
-      "title": "職安優良單位及人員獲表揚 陳其邁勉持續打造更安心友善的工作環境",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBabUwwLWZTaUk0S3NKeGsyUHZKVlBNdHEzNmpRTElaVHJLOWkxTHlRM1p3OGdiQUlTT1piSGF4al9tUjdENGxzSHhyWk01blFoc3c?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 03:47:54 GMT",
-      "pubTs": 1797479274.0,
-      "desc": "職安優良單位及人員獲表揚 陳其邁勉持續打造更安心友善的工作環境&nbsp;&nbsp;蕃新聞",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "3510d144b7cd0405",
-      "title": "職業安全衛生－職場霸凌防治措施常見問答勞工篇",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zc25NaFctMnRNZ2dtbmNLZ2RZWWZURlBPVVhXS0R1cEtMQktKZm83R0RwaU1wSVdqT1o2bnJUb3ltQ1RqRDJDZDRJSTJYVzlwTkNaU0p1aUdzX3doVkE?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 01:28:24 GMT",
-      "pubTs": 1797470904.0,
-      "desc": "職業安全衛生－職場霸凌防治措施常見問答勞工篇&nbsp;&nbsp;基隆市政府",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
-      "key": "fd3547389e268cbd",
-      "title": "奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡 遺屬要求海事處查真相 工權會批事件匪而所思",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNdU5fOUw0dm52NTRCczdUU2NFM2tTMW1Ld3NXVDE1bG9Gc01UOWNCbnZQUFNWOXdKZVVCUWFhT2FrVXdGZVFfcm5BM3ZyZDMzb3FLZ0I4LXEzQVZRemZNNngySWZDLVU0VjNqbnhCNDhQdEFCWkZlUXRNaXJiRWp5R1duLUgzT2d5QXJrNGg5N0ItSFptdFdVN1FrVEptdjFDVmFudDVMODFtNGVvMU01eEpMSG5OMFVKQkdDUmZCWWprcTBuMkdfc2tleExrTm84NE1qT0ZZMUpPajZjNjB5QnhfeU5rNThRZUZlRUx2Z01mcEhZUUNHMXF4b2UzU3VsMHlzLW1kSUFKamdURFM5Y3BKc3NiWWc2MG9EY2dnZFJjNmswSTJnbXV6aGdSY2hVNDl3WC03M0NRSXM0QjNvVWVNUlRwUU5QZkRz?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 15:00:04 GMT",
-      "pubTs": 1797433204.0,
-      "desc": "奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡 遺屬要求海事處查真相 工權會批事件匪而所思&nbsp;&nbsp;集誌社",
-      "source_id": "gnews_incident",
-      "source_name": "重大職災新聞",
-      "badge": "red"
-    },
-    {
-      "key": "d347ce40268e6578",
-      "title": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」",
-      "link": "https://news.google.com/rss/articles/CBMi9wZBVV95cUxQSmdVanBTaFd1LUVsUXZoU29relU1T2VDX0VGS3dlQkxWMUJ3ZzBhNWtoSS1WSzZoX0NwWDRidU45ZW1rMWZHV0o5ZDNvOVpKamRCYkZJNmFEQnlxYl84V2N0c3c0alpxV0RpVlgxaGpuVjBrLUlPVjJZTlBQRk9WaDU4Tl9DNFZLa1JUU1hsVk9qcGE4LS1naEdKTG1tdm9ZeG8xQkkyeW5OUzE3NGlKRDV3R3J4NG9uSGdoNnRZVDRlUzhOWnVSZkRabWVBQXY2LTJkb2xucGdTeW93YmN1elEzU0N5Q0plVWV3QXNoOGFKcWV6bUJoNl85bUhtX2xiQ05OVmVTaU1PdEZVcHY3Y0Z0emx0NjdIUGVmeGNoQ0NKZWNVd3JZVlZHME4tM2VJQVJmSnJYLUx4Z29oLWIzdHB0cy1YYjR6WXdNX2M0ejk1ZDk0MVhlN1B4YW5uMUVvcHdLQmFUYTRzNWZjdDZ2c3dKNkF4ZEdCclVkTTRRZ09PZG45WW9kSkM5S2pjdWpJbzNKMXNHeTNHX01hOWtqNWJxaW95cDN6cTBocFFfTTUzbjY0WDFGR2lrT2RJc1AtclNIMkhqRGdFMXBuUVhLbkdCY2J6N3JYNFp2SkQ2Rko2ZDc5VmkyQnNBU3dxcnNUOWRpaW1fZHIyWHhRUU14VkZWUGlQNWNNSGIzUDZIWFplTVZJR1hCTjlJcno1NU5mZ0l1NlBzanhDeVRWZDlkNXAwSURISUtrRWV5WDdGLVpVdWwxUHhNNTR4Um1YdU1BUTAyd1B2dkJqMHJ0Mk1hdEFNRjhuQ2gwU2QzZnBOVlBvRk5BbmdwRnJGcDNPWXVtb1Q2UHNfMXdOV2dGVGlmaEhHenR0X2Nyc1VZNTFJUDlFMVRxOGpsaGFTYkJUbmpLY3pKXzIxTV9mRmRaNFFfcUI2ZlBqeEFkZkYtNUJKeWxWc0JsZEUzS3RjODVsbXkxUDdBY18xSEtscVRKRlA5akdKWEMzSzBTNkQyVk8xWXhSaWl4QnFhZFhiUFZIV3diYzZnc3ZxdVUtcnhKaWFWdjVCTjFCY25BeFBGRjQ0NWJSYlh2QkZIQTc3a2pEd29BSThucXp4T0QwVHYxLVV5SnFsSkNaTGxFNC1VOTRoQnZUbm1DbXUzSnE4WERhT1pKSEJJTkxWRQ?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 08:10:19 GMT",
-      "pubTs": 1797408619.0,
-      "desc": "臺灣港務公司榮獲勞動部頒發「115年度職業安全衛生優良單位五星獎」&nbsp;&nbsp;視傳媒",
-      "source_id": "gnews_ohs",
-      "source_name": "職安衛動態",
-      "badge": "purple"
-    },
-    {
       "key": "eb9cae4fca606f05",
       "title": "強化危險化學品安全管理，職安署邀企業高階主管座談，並啟動專案檢查，防範火災爆炸事故",
       "link": "https://www.osha.gov.tw/48110/48417/48423/219370/",
@@ -1673,5 +1728,5 @@
       "badge": "green"
     }
   ],
-  "lastUpdated": "2026-12-30T07:26:24.875187+00:00"
+  "lastUpdated": "2026-12-31T07:30:07.111563+00:00"
 }
